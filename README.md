@@ -1,2 +1,4 @@
-# ml-prep-log
-learning ml
+phase 1
+phase 2
+phase 3
+phase 4
